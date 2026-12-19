@@ -1,5 +1,5 @@
 /*
- * SWARANTARA: the 72 Melakarta ragas.
+ * SWARAANTARA: the 72 Melakarta ragas.
  *
  * Each row: [number, Devanagari, IAST (scholarly spelling), everyday spelling, other names]
  *

@@ -1,6 +1,6 @@
 {
-  "name": "SWARANTARA · Katapayadi Decoder",
-  "short_name": "Swarantara",
+  "name": "SWARAANTARA · Katapayadi Decoder",
+  "short_name": "Swaraantara",
   "description": "Decode the number hidden in every Melakarta raga name with the Katapayadi system.",
   "start_url": "./",
   "scope": "./",

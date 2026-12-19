@@ -1,5 +1,5 @@
 /*
- * SWARANTARA: Katapayadi logic.
+ * SWARAANTARA: Katapayadi logic.
  *
  * Pure functions, no page code, so they can be tested with Node
  * (see tests/katapayadi.test.mjs).

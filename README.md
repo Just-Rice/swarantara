@@ -1,4 +1,4 @@
-# SWARANTARA · स्वरान्तर
+# SWARAANTARA · स्वरान्तर
 
 **The Katapayadi code of the 72 Melakarta ragas.** An interactive website for the CBSE Science Exhibition 2026–27
 (sub-theme: *Mathematical Modelling and Computational Thinking*).
@@ -14,7 +14,7 @@ Visitors type a raga name (in English letters or Devanagari) and the site decode
 It also has: number → raga lookup, a tappable Katapayadi table, all 72 ragas grouped by chakra,
 the 6 × 6 × 2 = 72 derivation, and an **Accessibility** panel (English / Sanskrit, script for raga names,
 text size, light/dark, high contrast, reduce motion). A second page, `tala/`, shows how Carnatic speed levels
-(kalams) form a geometric progression, plays the correct speed and checks your tapping. A third page, `swara/`, is a live pitch graph for singing (both pages' main text is English only for now). It works on phones and keeps working offline after the first visit.
+(kalams) form a geometric progression, plays the correct speed and checks your tapping. A third page, `swara/`, is a live pitch graph for singing, with a "What you sang" panel (swara-by-swara report and raga check) and "Hear what went wrong" (play or download each off note as WAV) (both pages' main text is English only for now). It works on phones and keeps working offline after the first visit.
 
 ## Files
 

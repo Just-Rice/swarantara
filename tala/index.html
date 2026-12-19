@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Geometric Progression in Tala · SWARANTARA</title>
+  <title>Geometric Progression in Tala · SWARAANTARA</title>
   <meta name="description" content="Hear a geometric progression: in Carnatic music each speed level (kalam) multiplies the notes per beat by the same ratio. Explore the sequence, play the correct speed and check your own tapping.">
   <meta name="theme-color" content="#6b1414">
   <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
@@ -30,7 +30,7 @@
     // Apply saved settings before the page paints (avoids a flash of the wrong theme).
     (function () {
       try {
-        var s = JSON.parse(localStorage.getItem("swarantara.settings.v1") || "{}") || {};
+        var s = JSON.parse(localStorage.getItem("swaraantara.settings.v1") || "{}") || {};
         var h = document.documentElement;
         if (s.size) h.setAttribute("data-size", s.size);
         if (s.theme) h.setAttribute("data-theme", s.theme);
@@ -48,11 +48,11 @@
 
   <header class="masthead">
     <div class="bar">
-      <a class="brand" href="../" aria-label="SWARANTARA">
+      <a class="brand" href="../" aria-label="SWARAANTARA">
         <img src="../assets/icon.svg" alt="" width="44" height="44">
         <span class="brand-text">
           <span class="brand-dev" lang="sa">स्वरान्तर</span>
-          <span class="brand-lat">SWARANTARA</span>
+          <span class="brand-lat">SWARAANTARA</span>
         </span>
       </a>
       <button id="open-settings" class="icon-btn" type="button" data-i18n-attr="aria-label:settings.open;title:settings.open" aria-haspopup="dialog">

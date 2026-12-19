@@ -1,5 +1,5 @@
 /*
- * SWARANTARA: simple English-letters → Devanagari converter.
+ * SWARAANTARA: simple English-letters → Devanagari converter.
  *
  * Lets visitors type a word in English letters ("harikambhoji", "Anagha")
  * and see it in Devanagari so it can be decoded.

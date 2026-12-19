@@ -1,5 +1,5 @@
 /*
- * SWARANTARA: sound.
+ * SWARAANTARA: sound.
  * Swaras: a soft plucked, veena-like tone made with the Web Audio API.
  * Tanpura: a recorded loop (assets/audio/tanpura-gs.mp3), shifted to the chosen Sa.
  */

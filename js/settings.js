@@ -1,11 +1,11 @@
 /*
- * SWARANTARA: accessibility settings.
+ * SWARAANTARA: accessibility settings.
  * Choices are saved on this device only (localStorage). If saving is not
  * allowed (private browsing), the settings still work until the page closes.
  */
 (function (root) {
   "use strict";
-  var KEY = "swarantara.settings.v1";
+  var KEY = "swaraantara.settings.v1";
   var DEFAULTS = { lang: "en", script: "dev", size: "1", theme: "auto", contrast: false, motion: false, bg: true };
   var state = load();
   var listeners = [];

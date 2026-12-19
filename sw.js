@@ -1,5 +1,5 @@
 /*
- * SWARANTARA service worker: makes the site work offline after one visit.
+ * SWARAANTARA service worker: makes the site work offline after one visit.
  *
  * Strategy: always try the network first (so a new version shows up straight
  * away), and fall back to the saved copy when offline or when the network is
@@ -7,7 +7,7 @@
  *
  * When you change any file, bump VERSION.
  */
-var VERSION = "swarantara-v12";
+var VERSION = "swaraantara-v13";
 var NETWORK_TIMEOUT_MS = 4000;
 
 // Note: no "index.html" or "404.html" here. Cloudflare Pages redirects those

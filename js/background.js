@@ -1,5 +1,5 @@
 /*
- * SWARANTARA: moving background.
+ * SWARAANTARA: moving background.
  * Marigold petals drift down and diya sparks rise, behind the page.
  * Like the rice on just-rice.github.io: they sway, shift a little when you
  * scroll, and move out of the way of a finger or mouse.

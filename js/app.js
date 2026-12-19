@@ -1,5 +1,5 @@
 /*
- * SWARANTARA: page behaviour (decoder, reverse lookup, table, 72-raga grid).
+ * SWARAANTARA: page behaviour (decoder, reverse lookup, table, 72-raga grid).
  */
 (function () {
   "use strict";

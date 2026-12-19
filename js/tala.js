@@ -1,5 +1,5 @@
 /*
- * SWARANTARA: "Geometric Progression in Tala" page (tala/).
+ * SWARAANTARA: "Geometric Progression in Tala" page (tala/).
  *
  * 1. The progression: speed level n has a_n = a · r^(n−1) notes per akshara.
  * 2. A metronome that plays the akshara pulse and the notes of the chosen level.

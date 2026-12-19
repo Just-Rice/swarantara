@@ -1,5 +1,5 @@
 /*
- * SWARANTARA: all the words on the page, in English (en) and Sanskrit (sa).
+ * SWARAANTARA: all the words on the page, in English (en) and Sanskrit (sa).
  *
  * To change any text, edit it here. {curly} words are filled in by the page.
  * The Sanskrit was written carefully, but please ask a Sanskrit teacher to
@@ -8,7 +8,7 @@
 (function (root) {
   var STR = {
     en: {
-      "meta.title": "SWARANTARA · Katapayadi Decoder",
+      "meta.title": "SWARAANTARA · Katapayadi Decoder",
       "skip": "Skip to the decoder",
       "brand.sub": "The Katapayadi code of the 72 Melakarta ragas",
       "settings.open": "Accessibility settings",
@@ -18,16 +18,16 @@
       "nav.swara": "Pitch graph",
 
       // The "Geometric Progression in Tala" page (tala/). Its main text is in tala/index.html and js/tala.js, English only for now.
-      "tala.metaTitle": "Geometric Progression in Tala · SWARANTARA",
+      "tala.metaTitle": "Geometric Progression in Tala · SWARAANTARA",
       "tala.sub": "Mathematics in the rhythm of Carnatic music",
       "tala.skip": "Skip to the progression",
       "tala.foot": "Built for a mathematics and music project · Geometric progressions in Carnatic tala",
 
       // The "Swara Pitch Graph" page (swara/). Its main text is in swara/index.html and js/swara.js, English only for now.
-      "swara.metaTitle": "Swara Pitch Graph · SWARANTARA",
+      "swara.metaTitle": "Swara Pitch Graph · SWARAANTARA",
       "swara.sub": "Sing into the mic. The line is your pitch; the lines across are the swaras of the raga, measured from your shruti (Sa).",
       "swara.skip": "Skip to the pitch graph",
-      "swara.foot": "Listening happens in your browser. Nothing is recorded or sent anywhere.",
+      "swara.foot": "Listening happens in your browser. Nothing is uploaded or sent anywhere, and audio is only saved if you press Download.",
 
       "hero.title": "Every raga hides its number in its name",
       "hero.body": "Over 300 years ago, musicologists arranged the 72 parent (Melakarta) ragas of Carnatic music in a mathematical order. Then they named each raga so that its first two syllables encode its number, using the ancient Katapayadi system. Type a raga below and watch the algorithm decode it.",
